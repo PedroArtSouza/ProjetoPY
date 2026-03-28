@@ -1,0 +1,651 @@
+[
+    {
+        "pecas":{
+            "id":"VO-I-R-BR",
+            "peca":"Volante esportivo couro",
+            "tipo":"Interna",
+            "compatibilidade":"R",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-10"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"VO-I-R-BR",
+            "peca":"Volante esportivo couro",
+            "tipo":"Interna",
+            "compatibilidade":"R",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-10"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"BA-I-T-BR",
+            "peca":"Banco premium couro",
+            "tipo":"Interna",
+            "compatibilidade":"T",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-12"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"RA-L-P-BR",
+            "peca":"Radio bluetooth touch",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-15"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"PA-L-R-BR",
+            "peca":"Painel digital esportivo",
+            "tipo":"Eletrica",
+            "compatibilidade":"R",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-16"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"RE-E-P-BR",
+            "peca":"Retrovisor cromado",
+            "tipo":"Externa",
+            "compatibilidade":"P",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-17"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"SU-M-R-BR",
+            "peca":"Kit suspensão esportiva",
+            "tipo":"Mecanica",
+            "compatibilidade":"R",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-18"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"FA-L-P-BR",
+            "peca":"Farol LED moderno",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-19"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"RO-E-R-BR",
+            "peca":"Rodas esportivas aro18",
+            "tipo":"Externa",
+            "compatibilidade":"R",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-20"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"RC-L-P-BR",
+            "peca":"Radio retro classico",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-21"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"VM-I-P-BR",
+            "peca":"Volante madeira classico",
+            "tipo":"Interna",
+            "compatibilidade":"P",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-22"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"CF-E-R-BR",
+            "peca":"Capo fibra carbono",
+            "tipo":"Externa",
+            "compatibilidade":"R",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-23"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"BT-I-P-BR",
+            "peca":"Bancos traseiros reforcados",
+            "tipo":"Interna",
+            "compatibilidade":"P",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-24"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"EE-M-T-BR",
+            "peca":"Escapamento esportivo inox",
+            "tipo":"Mecanica",
+            "compatibilidade":"T",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-25"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"PV-L-P-BR",
+            "peca":"Painel analogico vintage",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-26"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"IL-L-T-BR",
+            "peca":"Kit iluminacao interna LED",
+            "tipo":"Eletrica",
+            "compatibilidade":"T",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-27"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"PR-E-P-BR",
+            "peca":"Parachoque reforcado",
+            "tipo":"Externa",
+            "compatibilidade":"P",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-28"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"SE-L-R-BR",
+            "peca":"Sensor estacionamento",
+            "tipo":"Eletrica",
+            "compatibilidade":"R",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-29"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"MU-L-T-BR",
+            "peca":"Central multimidia",
+            "tipo":"Eletrica",
+            "compatibilidade":"T",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-30"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"FE-M-R-BR",
+            "peca":"Kit freio esportivo",
+            "tipo":"Mecanica",
+            "compatibilidade":"R",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-02-01"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"LT-L-P-BR",
+            "peca":"Lanterna traseira LED",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-02-02"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"RA-L-P-BR",
+            "peca":"premium couro",
+            "tipo":"Interna",
+            "compatibilidade":"T",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-12"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"RA-L-P-BR",
+            "peca":"Radio bluetooth touch",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-15"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"PA-L-R-BR",
+            "peca":"Painel digital esportivo",
+            "tipo":"Eletrica",
+            "compatibilidade":"R",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-16"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"RE-E-P-BR",
+            "peca":"Retrovisor cromado",
+            "tipo":"Externa",
+            "compatibilidade":"P",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-17"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"SU-M-R-BR",
+            "peca":"Kit suspensão esportiva",
+            "tipo":"Mecanica",
+            "compatibilidade":"R",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-18"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"FA-L-P-BR",
+            "peca":"Farol LED moderno",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-19"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"RO-E-R-BR",
+            "peca":"Rodas esportivas aro18",
+            "tipo":"Externa",
+            "compatibilidade":"R",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-20"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"RC-L-P-BR",
+            "peca":"Radio retro classico",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-21"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"VM-I-P-BR",
+            "peca":"Volante madeira classico",
+            "tipo":"Interna",
+            "compatibilidade":"P",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-22"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"CF-E-R-BR",
+            "peca":"Capo fibra carbono",
+            "tipo":"Externa",
+            "compatibilidade":"R",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-23"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"BT-I-P-BR",
+            "peca":"Bancos traseiros reforcados",
+            "tipo":"Interna",
+            "compatibilidade":"P",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-24"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"EE-M-T-BR",
+            "peca":"Escapamento esportivo inox",
+            "tipo":"Mecanica",
+            "compatibilidade":"T",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-25"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"PV-L-P-BR",
+            "peca":"Painel analogico vintage",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-26"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"IL-L-T-BR",
+            "peca":"Kit iluminacao interna LED",
+            "tipo":"Eletrica",
+            "compatibilidade":"T",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-27"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"PR-E-P-BR",
+            "peca":"Parachoque reforcado",
+            "tipo":"Externa",
+            "compatibilidade":"P",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-01-28"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"SE-L-R-BR",
+            "peca":"Sensor estacionamento",
+            "tipo":"Eletrica",
+            "compatibilidade":"R",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-01-29"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"MU-L-T-BR",
+            "peca":"Central multimidia",
+            "tipo":"Eletrica",
+            "compatibilidade":"T",
+            "fabricante":"AutoLux Components",
+            "data_fabricacao":"2026-01-30"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"FE-M-R-BR",
+            "peca":"Kit freio esportivo",
+            "tipo":"Mecanica",
+            "compatibilidade":"R",
+            "fabricante":"TitanDrive Industries",
+            "data_fabricacao":"2026-02-01"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":{
+            "id":"LT-L-P-BR",
+            "peca":"Lanterna traseira LED",
+            "tipo":"Eletrica",
+            "compatibilidade":"P",
+            "fabricante":"NovaMotion Parts",
+            "data_fabricacao":"2026-02-02"
+        },
+        "id":null,
+        "peca":null,
+        "tipo":null,
+        "compatibilidade":null,
+        "fabricante":null,
+        "data_fabricacao":null
+    },
+    {
+        "pecas":null,
+        "id":"MU-L-T-BR",
+        "peca":"Lanterna frontal LED",
+        "tipo":"Eletrica",
+        "compatibilidade":"P",
+        "fabricante":"NovaMotion Parts",
+        "data_fabricacao":1769990400000
+    }
+]
